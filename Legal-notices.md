@@ -4,7 +4,9 @@
 
 ## Libraries
 ### PHP
+- **Pest** licensed under the [MIT License](https://github.com/pestphp/pest/blob/master/LICENSE.md), [GitHub](https://github.com/pestphp/pest)
+- **PHP Whois** licensed under the [MIT License](https://github.com/io-developer/php-whois/blob/master/LICENSE), [GitHub](https://github.com/io-developer/php-whois)
 ### JS
-- jQuery licensed under the [MIT license](https://github.com/jquery/jquery/blob/main/LICENSE.txt), [GitHub](https://github.com/jquery/jquery)
+- **jQuery** licensed under the [MIT license](https://github.com/jquery/jquery/blob/main/LICENSE.txt), [GitHub](https://github.com/jquery/jquery)
 - **jQuery QR code** licensed under the [MIT license](https://github.com/jeromeetienne/jquery-qrcode/blob/master/MIT-LICENSE.txt), [GitHub](https://github.com/jeromeetienne/jquery-qrcode)
 - **Dark Mode Toggle** licensed under [Apache-2.0 License](https://github.com/GoogleChromeLabs/dark-mode-toggle/blob/master/LICENSE), [GitHub](https://github.com/GoogleChromeLabs/dark-mode-toggle)
