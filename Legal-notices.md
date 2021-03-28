@@ -1,3 +1,10 @@
 ## Designs
 - [Pure CSS Select](https://codepen.io/raubaca/pen/VejpQP) by Raúl Barrera [[MIT License](http://opensource.org/licenses/MIT)] as per [Codepen's licensing](https://blog.codepen.io/documentation/licensing/)
 - [Search bar animation](https://codepen.io/MilanMilosev/pen/JdgRpB) by Milan Milošev [[MIT License](http://opensource.org/licenses/MIT)] as per [Codepen's licensing](https://blog.codepen.io/documentation/licensing/)
+
+## Libraries
+### PHP
+### JS
+- jQuery licensed under the [MIT license](https://github.com/jquery/jquery/blob/main/LICENSE.txt), [GitHub](https://github.com/jquery/jquery)
+- **jQuery QR code** licensed under the [MIT license](https://github.com/jeromeetienne/jquery-qrcode/blob/master/MIT-LICENSE.txt), [GitHub](https://github.com/jeromeetienne/jquery-qrcode)
+- **Dark Mode Toggle** licensed under [Apache-2.0 License](https://github.com/GoogleChromeLabs/dark-mode-toggle/blob/master/LICENSE), [GitHub](https://github.com/GoogleChromeLabs/dark-mode-toggle)
