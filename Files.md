@@ -6,3 +6,12 @@ There is a simple interface at `/file` which is powered by a JS script, which up
 2. Starts a `XMLHttpRequest()` (please don't kill me for not using `fetch()`, but `XMLHttpRequest()` let's me update the progress bar)
 3. Updates the progress bar on every `onprogress` event
 4. If the upload succeeds, it creates a form (along with an anti-CSRF token and the returned URL) and submits it to `includes/new`, where the user gets a code for their file
+
+## Backend
+### PHP
+The file upload script for all uploads is here: https://github.com/aperta-principium/Interclip/blob/main/upload/index.php
+
+What it does is it takes the `uploaded_file` from the `$_FILES` superglobal and:
+1. Checks if the file is above the file size limit
+2. Creates a unique identifier for the file, getting the first 10 characters of a SHA1, which is generated from the `uniqid()` with the seed of the current timestamp joined with a random shuffle of the alphanumeric alphabet. 
+3. The extension of the file is scanned for illegal characters (anything non-ASCII basically)
