@@ -23,3 +23,9 @@ What it does is it takes the `uploaded_file` from the `$_FILES` superglobal and:
 The upload script does thee uploading in two easy steps:
 1. It copies the file to the cloud storage server via `rclone`
 2. It removes the original file
+
+### The file reverse-proxy
+All the content of the server is fetched via a modified version of [GDIndex](https://github.com/maple3142/GDIndex), which runs on Cloudflare workers to deliver all the files at awesome speeds.
+
+#### Limitations
+Google Drive content has a download quota, so hundreds of downloads will make it inaccessible for a couple of hours until 12 AM UTC+0.
