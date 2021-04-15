@@ -15,3 +15,11 @@ What it does is it takes the `uploaded_file` from the `$_FILES` superglobal and:
 1. Checks if the file is above the file size limit
 2. Creates a unique identifier for the file, getting the first 10 characters of a SHA1, which is generated from the `uniqid()` with the seed of the current timestamp joined with a random shuffle of the alphanumeric alphabet. 
 3. The extension of the file is scanned for illegal characters (anything non-ASCII basically)
+4. If it doesn't contain any, it moves the file from its `tmp_name` to `upload/uploads/` under the new name
+5. It executes `upload.sh` with an argument as the path of the newly uploaded file in the background
+6. It renders the URL in plaintext and exits
+
+### `upload.sh`
+The upload script does thee uploading in two easy steps:
+1. It copies the file to the cloud storage server via `rclone`
+2. It removes the original file
