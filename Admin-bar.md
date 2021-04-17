@@ -17,3 +17,5 @@ You can toggle the admin bar using <kbd>Shift+B</kbd>
 - **Memory**: The allocated memory to the PHP script
 - **Server load**: Returns three samples representing the average system load (the number of processes in the system run queue) over the last 1, 5, and 15 minutes, respectively ([from the PHP docs](https://www.php.net/manual/en/function.sys-getloadavg.php))
 - **PHP: X.X.X**: The local PHP environment version  
+- **Uptime**: The total uptime of the server
+- **Storage**: The used and total space left on the server
