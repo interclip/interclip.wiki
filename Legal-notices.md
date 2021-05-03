@@ -8,6 +8,7 @@
 - **PHP Whois** licensed under the [MIT License](https://github.com/io-developer/php-whois/blob/master/LICENSE), [GitHub](https://github.com/io-developer/php-whois)
 - **Sentry** licensed under [License](https://github.com/getsentry/sentry-php/blob/master/LICENSE), [GitHub](https://github.com/getsentry/sentry-php)
 - **Auth0** licensed under the [MIT License](https://github.com/auth0/auth0-PHP/blob/master/LICENSE.txt), [GitHub](https://github.com/auth0/auth0-PHP)
+- **Pecee/simple-router** licensed under the [MIT License](https://packagist.org/packages/pecee/simple-router), [GitHub](https://github.com/skipperbent/simple-php-router)
 
 
 ### JS
