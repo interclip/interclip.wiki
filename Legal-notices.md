@@ -15,6 +15,5 @@
 
 
 ### JS
-- **jQuery** licensed under the [MIT license](https://github.com/jquery/jquery/blob/main/LICENSE.txt), [GitHub](https://github.com/jquery/jquery)
 - **Dark Mode Toggle** licensed under [Apache-2.0 License](https://github.com/GoogleChromeLabs/dark-mode-toggle/blob/master/LICENSE), [GitHub](https://github.com/GoogleChromeLabs/dark-mode-toggle)
 - **SweetAlert2** licensed under the [MIT License](https://github.com/sweetalert2/sweetalert2/blob/master/LICENSE), [GitHub](https://github.com/sweetalert2/sweetalert2)
