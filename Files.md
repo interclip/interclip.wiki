@@ -13,7 +13,7 @@ The file upload script for all uploads is here: https://github.com/aperta-princi
 
 What it does is it takes the `uploaded_file` from the `$_FILES` superglobal and:
 1. Checks if the file is above the file size limit
-2. Creates a unique identifier for the file, getting the first 10 characters of a SHA1, which is generated from the `uniqid()` with the seed of the current timestamp joined with a random shuffle of the alphanumeric alphabet. This method does not check for duplicates because it would impact performance. There are about 3 quadrillions (3.656158440062976 × 10^15) of possible combinations of file ids.
+2. Creates a unique identifier for the file, getting the first 10 characters of a SHA1, which is generated from the `uniqid()` with the seed of the current timestamp joined with a random shuffle of the alphanumeric alphabet. This method does not check for duplicates because it would impact performance. There are about 3 quadrillion (3.656158440062976 × 10^15) of possible combinations of file ids.
 3. The extension of the file is scanned for illegal characters (anything non-ASCII basically)
 4. If it doesn't contain any, it moves the file from its `tmp_name` to `upload/uploads/` under the new name
 5. It executes `upload.sh` with an argument as the path of the newly uploaded file in the background
@@ -25,7 +25,7 @@ The upload script does thee uploading in two easy steps:
 2. It removes the original file
 
 ### The file reverse-proxy
-All the content of the server is fetched via a modified version of [GDIndex](https://github.com/maple3142/GDIndex), which runs on Cloudflare workers to deliver all the files at awesome speeds.
-
 #### Limitations
-Google Drive content has a download quota, so hundreds of downloads will make it inaccessible for a couple of hours until 12 AM UTC+0.
+There are currently 2 major limitations to Interclip files:
+1. The file proxy is deployed to Cloudflare workers and has a limit of 100K requests daily (if you want to bring Interclip files down, this is your way to go)
+2. The server is limited to 20TB of file uploads per month, which means, that users can upload a max of about 200K 3MB images per day. 
