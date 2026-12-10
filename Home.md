@@ -1,3 +1,3 @@
 Welcome to the Interclip wiki!
 
-You can find all the online docs at https://docs.interclip.app/.
+Yeah, that's it, there's not much here :).
